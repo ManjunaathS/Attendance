@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="5" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7A9CA2"/>
+      <stop offset="1" stop-color="#1C4A73"/>
+    </linearGradient>
+    <linearGradient id="face" x1="17" y1="15" x2="48" y2="49" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".98"/>
+      <stop offset="1" stop-color="#E0E7EE"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="19" fill="url(#bg)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="18.25" stroke="#fff" stroke-opacity=".3" stroke-width="1.5"/>
+  <circle cx="32" cy="32" r="17" stroke="url(#face)" stroke-width="3.5"/>
+  <path d="M32 22v10l7 4" stroke="url(#face)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m23.5 39.5 5 5 12-12" stroke="#D6EBE5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="76" y="43" fill="#1C4A73" font-family="Manrope, Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="-1.25">Attendrix</text>
+  <circle cx="236" cy="39" r="3" fill="#7A9CA2"/>
+</svg>

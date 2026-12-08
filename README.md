@@ -2,6 +2,8 @@
 
 Attend is a responsive React + Tailwind interface backed by a FastAPI service and PostgreSQL. It includes individual login, role and team scoping, attendance punches and breaks, approval flows, tasks, policies, news/events with event photos, organization chart, and resignation review.
 
+See [PROJECT_DOCUMENTATION.md](PROJECT_DOCUMENTATION.md) for the full architecture, data model, API map, workflows, deployment details, and interview-preparation guide.
+
 ## Run the full app with Docker Compose
 
 1. Install Docker Desktop and start it.

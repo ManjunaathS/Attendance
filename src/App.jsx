@@ -73,9 +73,7 @@ function Login({ onLogin }) {
   return (
     <main className="login-shell">
       <div className="login-brand">
-        <span className="brand-mark">
-          A<span>.</span>
-        </span>
+        <img className="brand-mark" src="/attendrix-mark.svg" alt="" />
         <span>
           Attendrix<span className="brand-dot"></span>
         </span>
@@ -316,9 +314,7 @@ export default function App() {
             setMobileMenuOpen(false);
           }}
         >
-          <span className="brand-mark">
-            A<span>.</span>
-          </span>
+          <img className="brand-mark" src="/attendrix-mark.svg" alt="" />
           <span>
             Attendrix<span className="brand-dot"></span>
           </span>

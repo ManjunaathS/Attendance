@@ -44,13 +44,10 @@
 .brand-mark {
   width: 31px;
   height: 31px;
-  border-radius: 11px;
-  background: var(--purple);
-  color: #fff;
-  font-size: 21px;
-  display: grid;
-  place-items: center;
-  box-shadow: 0 5px 12px #7357e84d;
+  border-radius: 10px;
+  display: block;
+  object-fit: contain;
+  filter: drop-shadow(0 5px 8px rgba(28, 74, 115, 0.2));
 }
 .brand-mark span,
 .brand-dot {
